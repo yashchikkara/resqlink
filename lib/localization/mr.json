@@ -1,0 +1,27 @@
+
+{
+  "select_role": "भूमिका निवडा",
+  "victim": "बळी",
+  "rescuer": "बचाव करणारा",
+  "admin": "प्रशासक",
+  "login": "लॉगिन",
+  "registering_as": "नोंदणी करत आहे",
+  "enter_name": "तुमचे नाव टाका",
+  "enter_phone": "तुमचा फोन नंबर टाका",
+  "name_required": "कृपया नाव टाका",
+  "phone_required": "कृपया फोन नंबर टाका",
+  "valid_phone": "कृपया वैध फोन नंबर टाका (10 अंक)",
+  "submit": "सबमिट करा",
+  "home": "मुख्यपृष्ठ",
+  "map": "नकाशा",
+  "report_incident": "घटना नोंदवा",
+  "view_reports": "अहवाल पहा",
+  "logout": "लॉगआउट",
+  "title": "शीर्षक",
+  "description": "वर्णन",
+  "location": "स्थान",
+  "report_saved": "अहवाल यशस्वीरित्या जतन केला",
+  "no_reports": "अहवाल सापडला नाही",
+  "saved_reports": "जतन केलेले अहवाल",
+  "file_report": "अहवाल सादर करा"
+}

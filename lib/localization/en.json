@@ -1,0 +1,27 @@
+
+{
+  "select_role": "Select Role",
+  "victim": "Victim",
+  "rescuer": "Rescuer",
+  "admin": "Admin",
+  "login": "Login",
+  "registering_as": "Registering as",
+  "enter_name": "Enter your name",
+  "enter_phone": "Enter your phone number",
+  "name_required": "Please enter your name",
+  "phone_required": "Please enter your phone number",
+  "valid_phone": "Please enter a valid phone number (10 digits)",
+  "submit": "Submit",
+  "home": "Home",
+  "map": "Map",
+  "report_incident": "Report Incident",
+  "view_reports": "View Reports",
+  "logout": "Logout",
+  "title": "Title",
+  "description": "Description",
+  "location": "Location",
+  "report_saved": "Report saved successfully",
+  "no_reports": "No reports found",
+  "saved_reports": "Saved Reports",
+  "file_report": "File Report"
+}

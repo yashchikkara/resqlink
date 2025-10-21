@@ -1,0 +1,41 @@
+name: resqlink2
+description: Offline map with SOS markers example
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  share_plus: ^12.0.0
+  provider: ^6.0.5    # Added for JSON localization
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.11
+  shared_preferences: ^2.0.15
+  permission_handler: ^12.0.1
+  flutter_bluetooth_serial: ^0.4.0
+  flutter_map: ^8.2.1
+  latlong2: ^0.9.1
+  flutter_map_tile_caching: 10.1.1
+  geolocator: ^14.0.2
+  image_picker: ^1.1.0            # Works for picking images
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+    - assets/lang/                  # Added language folder
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
